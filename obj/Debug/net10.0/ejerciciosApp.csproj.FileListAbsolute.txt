@@ -1,0 +1,14 @@
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/obj/Debug/net10.0/ejerciciosApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/obj/Debug/net10.0/ejerciciosApp.AssemblyInfoInputs.cache
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/obj/Debug/net10.0/ejerciciosApp.AssemblyInfo.cs
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/obj/Debug/net10.0/ejerciciosApp.csproj.CoreCompileInputs.cache
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/bin/Debug/net10.0/ejerciciosApp
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/bin/Debug/net10.0/ejerciciosApp.deps.json
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/bin/Debug/net10.0/ejerciciosApp.runtimeconfig.json
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/bin/Debug/net10.0/ejerciciosApp.dll
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/bin/Debug/net10.0/ejerciciosApp.pdb
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/obj/Debug/net10.0/ejerciciosApp.dll
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/obj/Debug/net10.0/refint/ejerciciosApp.dll
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/obj/Debug/net10.0/ejerciciosApp.pdb
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/obj/Debug/net10.0/ejerciciosApp.genruntimeconfig.cache
+/Users/wen/Desktop/ejerciciosLinQ/ejerciciosApp/obj/Debug/net10.0/ref/ejerciciosApp.dll
